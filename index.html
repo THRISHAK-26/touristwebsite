@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Karnataka Tourism | Inspiration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Karnataka Tourism</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#destinations">Where to Visit</a>
+    <a href="#inspiration">Inspiration</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h2>Where will your next trip take you?</h2>
+    <p>Discover waterfalls, beaches, hills & heritage across Karnataka</p>
+<a href="#destinations">
+  <button>Explore places</button>
+</a>
+  </div>
+  <div class="hero-overlay"></div>
+</section>
+
+<section id="destinations" class="section">
+  <h2>Top places to visit</h2>
+  <div class="grid">
+    <article class="place-card">
+      <img src="mysore.png" />
+      <div class="place-body">
+        <h3>Mysuru Palace</h3>
+        <p>Royal heritage & culture</p>
+      </div>
+    </article>
+    <article class="place-card">
+      <img src="coorg.png"/>
+      <div class="place-body">
+        <h3>Coorg</h3>
+        <p>Green hills & coffee trails</p>
+      </div>
+    </article>
+    <article class="place-card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop" />
+      <div class="place-body">
+        <h3>Gokarna</h3>
+        <p>Peaceful beaches</p>
+      </div>
+    </article>
+    <article class="place-card">
+      <img src="jogfalls.png" />
+      <div class="place-body">
+        <h3>Jog Falls</h3>
+        <p>Monsoon magic</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="inspiration" class="section soft">
+  <h2>Travel inspiration</h2>
+  <div class="chips">
+    <a href="weekend.html"><span>🌄Weekend Getaways</span></a>
+    <a href="nature.html"><span>🏕️Nature Escapes</span></a>
+    <a href="heritage.html"><span>🏛️Heritage Walks</span></a>
+    <a href="food.html"><span>🍲Food Trails</span></a>
+    <a href="sunrise.html"><span>🌅Best Sunrise Viewpoints</span></a>
+    <a href="rainy.html"><span>🌧️Rainy Season Trips</span></a>
+    <a href="cafes.html"><span>☕Hill Station Cafés</span></a>
+  </div>
+  <div class="grid mini">
+    <div class="inspo">Best sunrise viewpoints</div>
+    <div class="inspo">Rainy season road trips</div>
+    <div class="inspo">Hill-station cafés</div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Plan with us</h2>
+  <form onsubmit="return validateForm()" class="contact-card">
+    <input id="name" placeholder="Your name" required />
+    <input id="email" type="email" placeholder="Email" required />
+    <textarea id="message" placeholder="What kind of trip are you planning?"></textarea>
+    <button type="submit">Send</button>
+    <p id="formStatus"></p>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Karnataka Tourism • Built for competition</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
